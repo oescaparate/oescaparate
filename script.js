@@ -1,5 +1,5 @@
 /* ============================================
-   VINOTECA CUME DO AVIA — JavaScript
+   VINOTECA O ESCAPARATE — JavaScript
    ============================================ */
 
 // --- Translations ---
@@ -28,21 +28,21 @@ const translations = {
     // Sobre el proyecto
     'about-title': 'El proyecto',
     'about-subtitle': 'Una vinoteca con raíces en el Ribeiro',
-    'about-p1': 'La Vinoteca Cume do Avia nace como un espacio dedicado a descubrir y compartir el vino del Ribeiro desde una perspectiva cercana y contemporánea. Vinculada a la bodega Cume do Avia, esta vinoteca aspira a convertirse en un punto de encuentro entre el vino, las personas y el territorio.',
+    'about-p1': 'La Vinoteca O Escaparate nace como un espacio dedicado a descubrir y compartir el vino del Ribeiro desde una perspectiva cercana y contemporánea. Vinculada a la bodega O Escaparate, esta vinoteca aspira a convertirse en un punto de encuentro entre el vino, las personas y el territorio.',
     'about-p2': 'Concebida como un lugar de degustación abierto a vecinos y visitantes, la vinoteca ofrecerá una experiencia auténtica: conocer los vinos de la comarca, entender su historia y disfrutarlos acompañados de propuestas sencillas de maridaje.',
     'about-p3': 'El proyecto busca aportar valor al casco histórico de Ribadavia, reforzar su identidad vitivinícola y crear un espacio donde el vino sea el hilo conductor de conversaciones, encuentros y descubrimientos.',
 
     // Bodega
     'bodega-title': 'La bodega',
-    'bodega-subtitle': 'Cume do Avia: vinos ecológicos con alma gallega',
-    'bodega-intro': 'Cume do Avia es una bodega familiar situada en Ribadavia, en el corazón del Ribeiro, dedicada a la elaboración de vinos ecológicos que reflejan el carácter del territorio gallego. El proyecto nace del trabajo conjunto de viticultores comprometidos con la sostenibilidad, el respeto por la naturaleza y la recuperación de variedades autóctonas.',
+    'bodega-subtitle': 'O Escaparate: vinos ecológicos con alma gallega',
+    'bodega-intro': 'O Escaparate es una bodega familiar situada en Ribadavia, en el corazón del Ribeiro, dedicada a la elaboración de vinos ecológicos que reflejan el carácter del territorio gallego. El proyecto nace del trabajo conjunto de viticultores comprometidos con la sostenibilidad, el respeto por la naturaleza y la recuperación de variedades autóctonas.',
     'bodega-f1-title': 'Viticultura ecológica',
     'bodega-f1-text': 'Uvas cultivadas con prácticas ecológicas, buscando siempre el equilibrio entre tradición e innovación en cada viñedo.',
     'bodega-f2-title': 'Variedades autóctonas',
     'bodega-f2-text': 'Recuperación y puesta en valor de las variedades propias del Ribeiro, expresando el paisaje y la cultura de Galicia.',
     'bodega-f3-title': 'Enoturismo',
     'bodega-f3-text': 'Visitas a viñedos, catas y actividades para acercar el mundo del vino al público desde la propia tierra.',
-    'bodega-link': 'Visitar la web de Cume do Avia',
+    'bodega-link': 'Visitar la web de O Escaparate',
 
     // Experiencia
     'exp-title': 'La experiencia',
@@ -102,7 +102,7 @@ const translations = {
     'cat-hero-title': 'Nuestros vinos',
     'cat-hero-subtitle': 'Vinos ecológicos elaborados con variedades autóctonas, fermentación espontánea y mínima intervención.',
     'cat-hero-btn': 'Hacer un pedido',
-    'cat-gama1-title': 'Gama Cume do Avia',
+    'cat-gama1-title': 'Gama O Escaparate',
     'cat-gama1-subtitle': 'Vinos ecológicos de viñedo propio',
     'cat-gama2-title': 'Gama Sentivino',
     'cat-gama2-subtitle': 'Vinos accesibles, misma filosofía',
@@ -142,7 +142,7 @@ const translations = {
     // Puntos de venta
     'pdv-title': 'Puntos de venta',
     'pdv-subtitle': 'Dónde encontrar nuestros vinos',
-    'pdv-intro': 'Además de en la propia vinoteca, puedes encontrar los vinos de Cume do Avia en una selección de tiendas gourmet, vinotecas y espacios gastronómicos de Galicia comprometidos con el producto local.',
+    'pdv-intro': 'Además de en la propia vinoteca, puedes encontrar los vinos de O Escaparate en una selección de tiendas gourmet, vinotecas y espacios gastronómicos de Galicia comprometidos con el producto local.',
     'pdv-note': '¿Tienes una tienda o restaurante y quieres ofrecer nuestros vinos? Escríbenos desde la sección de contacto.',
 
     // Catas
@@ -185,8 +185,8 @@ const translations = {
     'footer-desc': 'Un espacio para descubrir y compartir el vino del Ribeiro en el corazón de Ribadavia.',
     'footer-nav-title': 'Navegación',
     'footer-contact-title': 'Contacto',
-    'footer-bodega': 'Bodega Cume do Avia',
-    'footer-copy': '© 2026 Vinoteca Cume do Avia · Ribadavia, Ourense.',
+    'footer-bodega': 'Bodega O Escaparate',
+    'footer-copy': '© 2026 Vinoteca O Escaparate · Ribadavia, Ourense.',
     'footer-project': 'Un proyecto vinculado a',
   },
 
@@ -214,21 +214,21 @@ const translations = {
     // Sobre el proyecto
     'about-title': 'O proxecto',
     'about-subtitle': 'Unha vinoteca con raíces no Ribeiro',
-    'about-p1': 'A Vinoteca Cume do Avia nace como un espazo dedicado a descubrir e compartir o viño do Ribeiro desde unha perspectiva próxima e contemporánea. Vinculada á adega Cume do Avia, esta vinoteca aspira a converterse nun punto de encontro entre o viño, as persoas e o territorio.',
+    'about-p1': 'A Vinoteca O Escaparate nace como un espazo dedicado a descubrir e compartir o viño do Ribeiro desde unha perspectiva próxima e contemporánea. Vinculada á adega O Escaparate, esta vinoteca aspira a converterse nun punto de encontro entre o viño, as persoas e o territorio.',
     'about-p2': 'Concibida como un lugar de degustación aberto a veciños e visitantes, a vinoteca ofrecerá unha experiencia auténtica: coñecer os viños da comarca, entender a súa historia e gozalos acompañados de propostas sinxelas de maridaxe.',
     'about-p3': 'O proxecto busca achegar valor ao casco histórico de Ribadavia, reforzar a súa identidade vitivinícola e crear un espazo onde o viño sexa o fío condutor de conversas, encontros e descubrimentos.',
 
     // Bodega
     'bodega-title': 'A adega',
-    'bodega-subtitle': 'Cume do Avia: viños ecolóxicos con alma galega',
-    'bodega-intro': 'Cume do Avia é unha adega familiar situada en Ribadavia, no corazón do Ribeiro, dedicada á elaboración de viños ecolóxicos que reflicten o carácter do territorio galego. O proxecto nace do traballo conxunto de viticultores comprometidos coa sustentabilidade, o respecto pola natureza e a recuperación de variedades autóctonas.',
+    'bodega-subtitle': 'O Escaparate: viños ecolóxicos con alma galega',
+    'bodega-intro': 'O Escaparate é unha adega familiar situada en Ribadavia, no corazón do Ribeiro, dedicada á elaboración de viños ecolóxicos que reflicten o carácter do territorio galego. O proxecto nace do traballo conxunto de viticultores comprometidos coa sustentabilidade, o respecto pola natureza e a recuperación de variedades autóctonas.',
     'bodega-f1-title': 'Viticultura ecolóxica',
     'bodega-f1-text': 'Uvas cultivadas con prácticas ecolóxicas, buscando sempre o equilibrio entre tradición e innovación en cada viñedo.',
     'bodega-f2-title': 'Variedades autóctonas',
     'bodega-f2-text': 'Recuperación e posta en valor das variedades propias do Ribeiro, expresando a paisaxe e a cultura de Galicia.',
     'bodega-f3-title': 'Enoturismo',
     'bodega-f3-text': 'Visitas a viñedos, catas e actividades para achegar o mundo do viño ao público desde a propia terra.',
-    'bodega-link': 'Visitar a web de Cume do Avia',
+    'bodega-link': 'Visitar a web de O Escaparate',
 
     // Experiencia
     'exp-title': 'A experiencia',
@@ -288,7 +288,7 @@ const translations = {
     'cat-hero-title': 'Os nosos viños',
     'cat-hero-subtitle': 'Viños ecolóxicos elaborados con variedades autóctonas, fermentación espontánea e mínima intervención.',
     'cat-hero-btn': 'Facer un pedido',
-    'cat-gama1-title': 'Gama Cume do Avia',
+    'cat-gama1-title': 'Gama O Escaparate',
     'cat-gama1-subtitle': 'Viños ecolóxicos de viñedo propio',
     'cat-gama2-title': 'Gama Sentivino',
     'cat-gama2-subtitle': 'Viños accesibles, mesma filosofía',
@@ -328,7 +328,7 @@ const translations = {
     // Puntos de venta
     'pdv-title': 'Puntos de venda',
     'pdv-subtitle': 'Onde atopar os nosos viños',
-    'pdv-intro': 'Ademais da propia vinoteca, podes atopar os viños de Cume do Avia nunha selección de tendas gourmet, vinotecas e espazos gastronómicos de Galicia comprometidos co produto local.',
+    'pdv-intro': 'Ademais da propia vinoteca, podes atopar os viños de O Escaparate nunha selección de tendas gourmet, vinotecas e espazos gastronómicos de Galicia comprometidos co produto local.',
     'pdv-note': 'Tes unha tenda ou restaurante e queres ofrecer os nosos viños? Escríbenos desde a sección de contacto.',
 
     // Catas
@@ -371,8 +371,8 @@ const translations = {
     'footer-desc': 'Un espazo para descubrir e compartir o viño do Ribeiro no corazón de Ribadavia.',
     'footer-nav-title': 'Navegación',
     'footer-contact-title': 'Contacto',
-    'footer-bodega': 'Adega Cume do Avia',
-    'footer-copy': '© 2026 Vinoteca Cume do Avia · Ribadavia, Ourense.',
+    'footer-bodega': 'Adega O Escaparate',
+    'footer-copy': '© 2026 Vinoteca O Escaparate · Ribadavia, Ourense.',
     'footer-project': 'Un proxecto vinculado a',
   }
 };
