@@ -472,19 +472,23 @@ function handleContactForm(e) {
   const success = document.getElementById('form-success');
   const btn = form.querySelector('button[type="submit"]');
   const originalText = btn.textContent;
+  if (!contactEndpointReady()) {
+    alert('El formulario aún no está configurado.');
+    return;
+  }
+
   btn.disabled = true;
   btn.textContent = 'Enviando...';
 
-  fetch(form.action, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify({
-      name: form.querySelector('[name="name"]').value,
-      email: form.querySelector('[name="email"]').value,
-      message: form.querySelector('[name="message"]').value,
-      _subject: form.querySelector('[name="_subject"]').value
-    })
-  })
+  const body = new URLSearchParams({
+    name: form.querySelector('[name="name"]').value,
+    email: form.querySelector('[name="email"]').value,
+    message: form.querySelector('[name="message"]').value,
+    subject: form.querySelector('[name="_subject"]').value,
+    origin: 'Formulario de contacto'
+  });
+
+  fetch(CONTACT_ENDPOINT, { method: 'POST', body })
   .then(res => res.json())
   .then(data => {
     if (data.success) {
@@ -509,6 +513,14 @@ const CATAS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzgLJ8tH2XMxCHU7
 
 function catasEndpointReady() {
   return CATAS_ENDPOINT && !CATAS_ENDPOINT.includes('REEMPLAZAR');
+}
+
+// --- Contacto y Pedidos (email vía Google Apps Script) ---
+// Pega aquí la URL del Web App desplegado (termina en /exec).
+const CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycby530H08SRk_kelceo_W66IXs1p1Z-gV2I3dRb1_a8w13b-6cmWm6ceX0C9QIHEFLXkvA/exec';
+
+function contactEndpointReady() {
+  return CONTACT_ENDPOINT && CONTACT_ENDPOINT.indexOf('PEGA_AQUI') === -1;
 }
 
 async function checkCatasStatus() {
@@ -691,20 +703,24 @@ document.addEventListener('DOMContentLoaded', function () {
       const success = document.getElementById('pedidos-success');
       const btn = form.querySelector('button[type="submit"]');
       const originalText = btn.textContent;
+      if (!contactEndpointReady()) {
+        alert('El formulario aún no está configurado.');
+        return;
+      }
+
       btn.disabled = true;
       btn.textContent = 'Enviando...';
 
-      fetch(form.action, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          name: form.querySelector('[name="name"]').value,
-          email: form.querySelector('[name="email"]').value,
-          phone: form.querySelector('[name="phone"]').value,
-          message: form.querySelector('[name="message"]').value,
-          _subject: form.querySelector('[name="_subject"]').value
-        })
-      })
+      const body = new URLSearchParams({
+        name: form.querySelector('[name="name"]').value,
+        email: form.querySelector('[name="email"]').value,
+        phone: form.querySelector('[name="phone"]').value,
+        message: form.querySelector('[name="message"]').value,
+        subject: form.querySelector('[name="_subject"]').value,
+        origin: 'Formulario de pedidos (catálogo)'
+      });
+
+      fetch(CONTACT_ENDPOINT, { method: 'POST', body })
       .then(function (res) { return res.json(); })
       .then(function (data) {
         if (data.success) {
