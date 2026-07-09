@@ -185,9 +185,7 @@ const translations = {
     'footer-desc': 'Un espacio para descubrir y compartir el vino del Ribeiro en el corazón de Ribadavia.',
     'footer-nav-title': 'Navegación',
     'footer-contact-title': 'Contacto',
-    'footer-bodega': 'Bodega O Escaparate',
     'footer-copy': '© 2026 Vinoteca O Escaparate · Ribadavia, Ourense.',
-    'footer-project': 'Un proyecto vinculado a',
   },
 
   gl: {
@@ -371,9 +369,7 @@ const translations = {
     'footer-desc': 'Un espazo para descubrir e compartir o viño do Ribeiro no corazón de Ribadavia.',
     'footer-nav-title': 'Navegación',
     'footer-contact-title': 'Contacto',
-    'footer-bodega': 'Adega O Escaparate',
     'footer-copy': '© 2026 Vinoteca O Escaparate · Ribadavia, Ourense.',
-    'footer-project': 'Un proxecto vinculado a',
   }
 };
 
